@@ -1,0 +1,71 @@
+{
+  "doctors": [
+    {
+      "doctorId": 1004,
+      "doctorName": "Anupama Sharma"
+    },
+    {
+      "doctorId": 1005,
+      "doctorName": "Aakanksha Gupta"
+    },
+    {
+      "doctorId": 1006,
+      "doctorName": "Satish Singh"
+    },
+    {
+      "doctorId": 1007,
+      "doctorName": "Vibha Purvi"
+    }
+  ],
+  "specializations": [
+    {
+      "specializationCode": "GYN",
+      "specializationName": "Gynecologist"
+    },
+    {
+      "specializationCode": "CAR",
+      "specializationName": "Cardiologist"
+    },
+    {
+      "specializationCode": "ANE",
+      "specializationName": "Anesthesiologist"
+    }
+  ],
+  "doctorSpecializations": [
+    {
+      "doctorId": 1001,
+      "specializationCode": "ANE",
+      "specializationDate": "2010-01-01"
+    },
+    {
+      "doctorId": 1002,
+      "specializationCode": "CAR",
+      "specializationDate": "2010-01-01"
+    },
+    {
+      "doctorId": 1003,
+      "specializationCode": "CAR",
+      "specializationDate": "2010-01-01"
+    }
+  ],
+  "surgeries": [
+    {
+      "surgeryId": 5000,
+      "doctorId": 1001,
+      "surgeryDate": "2026-03-20",
+      "startTime": 3,
+      "endTime": 14,
+      "surgeryCategory": "ANE"
+    },
+    {
+      "surgeryId": 5001,
+      "doctorId": 1002,
+      "surgeryDate": "2026-03-20",
+      "startTime": 10,
+      "endTime": 16,
+      "surgeryCategory": "CAR"
+    }
+  ],
+  "_nextDoctorId": 1008,
+  "_nextSurgeryId": 5002
+}
